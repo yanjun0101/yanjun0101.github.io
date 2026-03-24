@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 初始畫面 -->
+        <div id="start-screen" class="screen active">
+            <div class="header-icon">✨🔮✨</div>
+            <h1>神秘運勢占卜</h1>
+            <p class="intro-text">集中精神，在心中默念你關心的事情，然後點擊下方按鈕，窺探今日的宇宙指引...</p>
+            <button id="draw-btn" class="main-btn">抽取今日運勢</button>
+        </div>
+
+        <!-- 結果畫面 -->
+        <div id="result-screen" class="screen hidden">
+            <div id="fortune-card" class="card">
+                <div class="result-header">
+                    <h2 id="fortune-title">大吉</h2>
+                    <p id="fortune-desc" class="desc">如同初升的太陽，運勢銳不可擋！</p>
+                </div>
+                
+                <div class="categories">
+                    <div class="category">
+                        <span class="icon">💼</span>
+                        <span class="cat-label">工作：</span>
+                        <span id="fortune-work" class="cat-content">表現亮眼，有升遷加薪機會。</span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">📚</span>
+                        <span class="cat-label">學業：</span>
+                        <span id="fortune-study" class="cat-content">思緒清晰，考試順利過關。</span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">❤️</span>
+                        <span class="cat-label">愛情：</span>
+                        <span id="fortune-love" class="cat-content">魅力四射，可能遇見命中注定。</span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">💰</span>
+                        <span class="cat-label">金錢：</span>
+                        <span id="fortune-money" class="cat-content">財源廣進，投資大有斬獲。</span>
+                    </div>
+                </div>
+
+                <div class="closing-box">
+                    <p id="fortune-closing" class="closing">今天是你的幸運日，放手去做吧！</p>
+                </div>
+            </div>
+            
+            <button id="redraw-btn" class="main-btn secondary">✨ 再占卜一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
